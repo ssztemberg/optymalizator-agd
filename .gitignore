@@ -1,0 +1,7 @@
+# your own shopping data stays local
+zakupy/*
+!zakupy/README.md
+__pycache__/
+*.pyc
+.DS_Store
+.claude/settings.local.json

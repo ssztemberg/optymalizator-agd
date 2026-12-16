@@ -1,0 +1,327 @@
+{
+ "about": "Promocje sklepów i cashbacki producentów sprawdzone 15–16.12.2026. Przed użyciem w innym terminie sprawdź je od nowa (CLAUDE.md, krok 3).",
+ "checked": "2026-12-16",
+ "stores": {
+  "euro": {
+   "name": "RTV Euro AGD",
+   "url": "https://www.euro.com.pl",
+   "codes_with_program": "outside_program",
+   "max_codes_per_order": null,
+   "notes": [
+    "Kody produktowe („cena z kodem”) naliczają się same. Przy aktywnym kodzie koszykowym (WIEL, 30za300) kody produktowe na innych produktach trzeba zaznaczyć ręcznie.",
+    "Zasady stosowania kodów: kilka kodów w jednym zamówieniu wolno, ale na jednym produkcie działa tylko jeden. Produkty warunkujące kod koszykowy tracą kody produktowe.",
+    "W grupie WIEL każdy produkt liczy się po cenie bez kodu; rabat dostaje tylko najtańszy.",
+    "Zwrot produktu warunkującego WIEL = zwrot całego zestawu; zakupy wielosztukowe nie podlegają „Zakupy bez obaw”.",
+    "Duże AGD dowożą technicy Euro; bez usługi wniesienia produkt zostaje przed budynkiem."
+   ],
+   "programs": {
+    "wiel": {
+     "name": "Piąty produkt za 1 zł (kod WIEL)",
+     "type": "cheapest",
+     "discounts": {
+      "2": 0.3,
+      "3": 0.55,
+      "4": 0.8
+     },
+     "fixed_price_from": 5,
+     "fixed_price": 1.0,
+     "min_items": 2,
+     "from": "2026-05-29",
+     "until": null,
+     "how": "W koszyku: „Dostępne promocje i kody” → zaznacz „Piąty produkt za 1 zł!” albo wpisz WIEL. Produkty muszą być różne i mieć kafelek programu."
+    },
+    "30za300": {
+     "name": "30 zł za każde wydane 300 zł",
+     "type": "per_amount",
+     "step": 300,
+     "value": 30,
+     "cap": 2400,
+     "min_items": 1,
+     "from": "2026-12-15",
+     "until": "2026-12-23",
+     "code": "30ZA300151226",
+     "how": "Kod koszykowy. Łączy się z ratami, nie łączy się z WIEL na tych samych produktach."
+    }
+   },
+   "installments": {
+    "name": "2 raty gratis (30 rat 0%)",
+    "tiers": [
+     [
+      300,
+      30000,
+      0.0666667
+     ]
+    ],
+    "with_programs": true,
+    "all_items_required": true,
+    "from": "2026-12-09",
+    "until": "2026-12-30",
+    "how": "Przy płatności wybierz raty 0% na 30 rat z „2 raty gratis”. Każdy produkt w zamówieniu musi mieć kafelek „2 raty gratis”. Sklep spłaca 2 raty jako zwrot; paragon się nie zmienia."
+   }
+  },
+  "me": {
+   "name": "Media Expert",
+   "url": "https://www.mediaexpert.pl",
+   "codes_with_program": "none",
+   "max_codes_per_order": 1,
+   "notes": [
+    "Multirabaty „nie łączą się z innymi promocjami ani obniżkami cen związanymi z kodami rabatowymi”: w zamówieniu z Multirabatami wszystko po cenie bez kodu.",
+    "Kody na kartach: „Kod rabatowy nie łączy się z innymi kodami rabatowymi”; model zakłada maks. 1 kod na zamówienie.",
+    "Pralki, suszarki i zmywarki w ME często mają tylko „50 rat 0%”, bez rat gratis (flaga installments=false w ofercie).",
+    "Część modeli jest tylko w wybranych sklepach (odbiór osobisty, czasem egzemplarze z ekspozycji): pickup_only=true."
+   ],
+   "programs": {
+    "multirabaty": {
+     "name": "Multirabaty: piąty produkt za 1 zł",
+     "type": "cheapest",
+     "discounts": {
+      "2": 0.3,
+      "3": 0.55,
+      "4": 0.8
+     },
+     "fixed_price_from": 5,
+     "fixed_price": 1.0,
+     "min_items": 2,
+     "from": "2025-04-18",
+     "until": null,
+     "how": "Kod k-4173 / naliczany w koszyku przy produktach z emblematem Multirabaty. Bez outletu i bez produktów partnerów."
+    }
+   },
+   "installments": {
+    "name": "2 raty gratis",
+    "tiers": [
+     [
+      300,
+      30000,
+      0.0666667
+     ]
+    ],
+    "with_programs": false,
+    "all_items_required": true,
+    "how": "Model zakłada (ostrożnie), że raty gratis w ME nie łączą się z Multirabatami. Termin akcji nie był sprawdzany: zweryfikuj na stronie ME."
+   }
+  },
+  "mm": {
+   "name": "MediaMarkt",
+   "url": "https://mediamarkt.pl",
+   "codes_with_program": "none",
+   "max_codes_per_order": null,
+   "notes": [
+    "W MM obniżki są zwykle wpisane w cenę (bez kodów), więc price = base.",
+    "Akcje typu „Electrolux Days” i „70 zł za każde 500 zł” to transakcje warunkowe: nie łączą się ze sobą ani z zestawami.",
+    "Cashback Haier w MM nie działa (tylko Euro i ME)."
+   ],
+   "programs": {
+    "electrolux_days": {
+     "name": "Electrolux Days (kod ELECTROLUXDAYS)",
+     "type": "cheapest",
+     "discounts": {
+      "2": 0.45,
+      "3": 0.65,
+      "4": 0.85
+     },
+     "fixed_price_from": 5,
+     "fixed_price": 1.0,
+     "min_items": 2,
+     "from": "2026-11-06",
+     "until": "2026-11-17"
+    },
+    "70za500": {
+     "name": "70 zł za każde wydane 500 zł",
+     "type": "per_amount",
+     "step": 500,
+     "value": 70,
+     "min_items": 2,
+     "from": "2026-11-10",
+     "until": "2026-11-17"
+    }
+   },
+   "installments": null
+  }
+ },
+ "cashbacks": [
+  {
+   "id": "siemens-6500",
+   "name": "Siemens „Zyskaj do 6 500 zł”",
+   "brand": "siemens",
+   "scope": "per_wave_sum",
+   "tiers": [
+    [
+     45000,
+     6500
+    ],
+    [
+     20000,
+     3500
+    ],
+    [
+     16000,
+     2400
+    ],
+    [
+     9500,
+     1400
+    ],
+    [
+     7000,
+     1000
+    ],
+    [
+     4300,
+     600
+    ],
+    [
+     3000,
+     400
+    ],
+    [
+     1990,
+     300
+    ]
+   ],
+   "from": "2026-10-01",
+   "until": "2026-12-31",
+   "register": "Zgłoszenie w 30 dni od zakupu, najpóźniej 30.01.2027. Zakupy w ciągu 30 dni od pierwszego = jeden zakup i jedna premia (suma po rabatach).",
+   "requires": "konsument, dowód zakupu bez NIP, zdjęcie tabliczki znamionowej każdego urządzenia, opinia z #opiniamotywowanapromocją",
+   "url": "https://www.siemens-home.bsh-group.com/pl",
+   "pool": "1 mln zł"
+  },
+  {
+   "id": "bosch-gotowanie",
+   "name": "Bosch „Zyskaj do 3 000 zł” (gotowanie)",
+   "brand": "bosch",
+   "categories": [
+    "piekarnik",
+    "piekarnik_mw",
+    "plyta",
+    "mikrofala",
+    "okap",
+    "szuflada"
+   ],
+   "scope": "per_wave_sum",
+   "tiers": [
+    [
+     20000,
+     3000
+    ],
+    [
+     15000,
+     2400
+    ],
+    [
+     9000,
+     1400
+    ],
+    [
+     6000,
+     900
+    ],
+    [
+     4000,
+     600
+    ],
+    [
+     2600,
+     400
+    ],
+    [
+     1299,
+     200
+    ]
+   ],
+   "from": "2026-10-01",
+   "until": "2026-12-31",
+   "register": "Zgłoszenie w 30 dni od zakupu, najpóźniej 30.01.2027. Zakupy w 30 dniach = jeden zakup.",
+   "requires": "konsument, bez NIP, tabliczka znamionowa, opinia z #opiniamotywowanapromocją; nie obejmuje sklepu Boscha",
+   "price_rule": "ostateczna cena po wszystkich rabatach, także udzielonych po zakupie",
+   "url": "https://www.bosch-home.pl/promocje",
+   "pool": "1 mln zł"
+  },
+  {
+   "id": "bosch-suszarki",
+   "name": "Bosch suszarki i pralko-suszarki „do 1 000 zł”",
+   "brand": "bosch",
+   "categories": [
+    "suszarka",
+    "pralkosuszarka"
+   ],
+   "scope": "per_item",
+   "tiers": [
+    [
+     4999,
+     1000
+    ],
+    [
+     3999,
+     750
+    ],
+    [
+     3499,
+     600
+    ],
+    [
+     2999,
+     500
+    ],
+    [
+     2499,
+     400
+    ],
+    [
+     1999,
+     200
+    ]
+   ],
+   "from": "2026-10-01",
+   "until": "2026-12-31",
+   "register": "Zgłoszenie do 30.01.2027 (bez limitu 30 dni). Premia osobno za każde urządzenie; podatek pokrywa organizator.",
+   "requires": "model z załącznika nr 1 regulaminu, konsument, bez NIP, tabliczka znamionowa, opinia z #opiniamotywowanapromocją",
+   "price_rule": "cena pojedynczego urządzenia z dowodu zakupu po wszystkich rabatach, także udzielonych po zakupie",
+   "url": "https://promocjebsh.pl/suszarkibosch",
+   "pool": "2,5 mln zł"
+  },
+  {
+   "id": "haier",
+   "name": "Haier „Otrzymaj zwrot do 5 000 zł”",
+   "brand": "haier",
+   "scope": "per_order_sum",
+   "min_items": 2,
+   "stores": [
+    "euro",
+    "me"
+   ],
+   "tiers": [
+    [
+     21000,
+     5000
+    ],
+    [
+     15500,
+     3300
+    ],
+    [
+     12500,
+     2200
+    ],
+    [
+     9500,
+     1400
+    ],
+    [
+     6500,
+     800
+    ],
+    [
+     3800,
+     400
+    ]
+   ],
+   "from": "2026-09-21",
+   "until": "2026-12-31",
+   "register": "Rejestracja w 14 dni od zakupu (promocja-haier.pl). Model liczy ostrożnie: oba urządzenia w jednym zamówieniu.",
+   "requires": "min. 2 urządzenia Haier z listy, bez NIP, zdjęcia tabliczek, screeny opinii z #PromocjaOpiniaHaier",
+   "url": "https://promocja-haier.pl",
+   "pool": "900 tys. zł"
+  }
+ ]
+}

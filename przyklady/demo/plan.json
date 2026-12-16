@@ -1,0 +1,184 @@
+{
+ "about": "Przykład na zmyślonych danych: modele i ceny są fikcyjne, marki i zasady promocji prawdziwe (migawka z grudnia 2026). Pokazuje, jak solver łączy „piąty produkt za 1 zł”, kody, raty gratis i cashbacki.",
+ "promotions": "promocje/2026-12-16.json",
+ "settings": {
+  "max_orders": 2,
+  "waves": [
+   1
+  ],
+  "installments": true,
+  "cautious": false,
+  "allow_pickup": true,
+  "top": 3,
+  "date": "2026-12-16"
+ },
+ "constraints": [
+  {
+   "type": "same_brand",
+   "categories": [
+    "pralka",
+    "suszarka"
+   ],
+   "why": "pralka i suszarka tej samej marki"
+  }
+ ],
+ "categories": {
+  "lodowka": [
+   {
+    "model": "LODOWKA-A",
+    "brand": "haier",
+    "offers": {
+     "euro": {
+      "price": 4300,
+      "base": 4500,
+      "programs": [
+       "wiel",
+       "30za300"
+      ],
+      "installments": true
+     }
+    }
+   }
+  ],
+  "pralka": [
+   {
+    "model": "PRALKA-A",
+    "brand": "bosch",
+    "offers": {
+     "euro": {
+      "price": 3800,
+      "base": 4200,
+      "programs": [
+       "wiel"
+      ],
+      "installments": true
+     }
+    }
+   },
+   {
+    "model": "PRALKA-B",
+    "brand": "bosch",
+    "offers": {
+     "me": {
+      "price": 3000,
+      "base": 3300,
+      "programs": [
+       "multirabaty"
+      ],
+      "installments": false
+     }
+    }
+   }
+  ],
+  "suszarka": [
+   {
+    "model": "SUSZARKA-A",
+    "brand": "bosch",
+    "offers": {
+     "euro": {
+      "price": 3900,
+      "base": 5000,
+      "programs": [
+       "wiel",
+       "30za300"
+      ],
+      "installments": true
+     }
+    }
+   },
+   {
+    "model": "SUSZARKA-B",
+    "brand": "bosch",
+    "offers": {
+     "euro": {
+      "price": 3500,
+      "base": 3800,
+      "programs": [
+       "wiel"
+      ],
+      "installments": true
+     },
+     "me": {
+      "price": 3600,
+      "base": 3800,
+      "programs": [
+       "multirabaty"
+      ],
+      "installments": false
+     }
+    }
+   }
+  ],
+  "zmywarka": [
+   {
+    "model": "ZMYWARKA-A",
+    "brand": "siemens",
+    "offers": {
+     "euro": {
+      "price": 2800,
+      "base": 3400,
+      "programs": [
+       "wiel",
+       "30za300"
+      ],
+      "installments": true
+     }
+    }
+   }
+  ],
+  "piekarnik_mw": [
+   {
+    "model": "PIEKARNIK-A",
+    "brand": "bosch",
+    "offers": {
+     "euro": {
+      "price": 4800,
+      "base": 5000,
+      "programs": [
+       "wiel"
+      ],
+      "installments": true
+     }
+    }
+   }
+  ],
+  "plyta": [
+   {
+    "model": "PLYTA-A",
+    "brand": "electrolux",
+    "offers": {
+     "euro": {
+      "price": 1900,
+      "base": 2000,
+      "programs": [
+       "30za300"
+      ],
+      "installments": true
+     },
+     "me": {
+      "price": 1850,
+      "base": 2100,
+      "programs": [
+       "multirabaty"
+      ],
+      "installments": true
+     }
+    }
+   },
+   {
+    "model": "PLYTA-B",
+    "brand": "siemens",
+    "offers": {
+     "euro": {
+      "price": 2100,
+      "base": 2500,
+      "programs": [
+       "wiel"
+      ],
+      "installments": true
+     }
+    }
+   }
+  ]
+ }
+}

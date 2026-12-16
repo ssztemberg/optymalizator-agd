@@ -1,0 +1,44 @@
+Zestawów: 8, czas 0.0 s. Maks. zamówień: 2, raty gratis: tak, tryb ostrożny: nie, dzień zakupu: 2026-12-16
+
+=== #1  KOSZT KOŃCOWY 16 600,67 zł  (na paragonach 19 715 zł, zwrot rat 1 314,33 zł, cashbacki 1 800 zł) ===
+  Zamówienie 1: RTV Euro AGD. Tryb: Piąty produkt za 1 zł (kod WIEL), 3 szt. w programie + raty gratis: zwrot ok. 759,33 zł (kredyt 11 390 zł)
+    lodowka      Haier       LODOWKA-A        z kodem     4 300 | bez kodu     4 500 -> płacisz     4 500  [wiel,30za300]
+    pralka       Bosch       PRALKA-A         z kodem     3 800 | bez kodu     4 200 -> płacisz     1 890  [wiel]
+    piekarnik_mw Bosch       PIEKARNIK-A      z kodem     4 800 | bez kodu     5 000 -> płacisz     5 000  [wiel]
+  Zamówienie 2: RTV Euro AGD. Tryb: Piąty produkt za 1 zł (kod WIEL), 3 szt. w programie + raty gratis: zwrot ok. 555 zł (kredyt 8 325 zł)
+    suszarka     Bosch       SUSZARKA-B       z kodem     3 500 | bez kodu     3 800 -> płacisz     3 800  [wiel]
+    zmywarka     Siemens     ZMYWARKA-A       z kodem     2 800 | bez kodu     3 400 -> płacisz     3 400  [wiel,30za300]
+    plyta        Siemens     PLYTA-B          z kodem     2 100 | bez kodu     2 500 -> płacisz     1 125  [wiel]
+  Cashbacki: Siemens „Zyskaj do 6 500 zł” 600 zł, Bosch „Zyskaj do 3 000 zł” (gotowanie) 600 zł, Bosch suszarki i pralko-suszarki „do 1 000 zł” 600 zł
+
+=== #2  KOSZT KOŃCOWY 16 618 zł  (na paragonach 18 750 zł, zwrot rat 932 zł, cashbacki 1 200 zł) ===
+  Zamówienie 1: RTV Euro AGD. Tryb: Piąty produkt za 1 zł (kod WIEL), 4 szt. w programie + raty gratis: zwrot ok. 932 zł (kredyt 13 980 zł)
+    lodowka      Haier       LODOWKA-A        z kodem     4 300 | bez kodu     4 500 -> płacisz     4 500  [wiel,30za300]
+    suszarka     Bosch       SUSZARKA-B       z kodem     3 500 | bez kodu     3 800 -> płacisz     3 800  [wiel]
+    zmywarka     Siemens     ZMYWARKA-A       z kodem     2 800 | bez kodu     3 400 -> płacisz       680  [wiel,30za300]
+    piekarnik_mw Bosch       PIEKARNIK-A      z kodem     4 800 | bez kodu     5 000 -> płacisz     5 000  [wiel]
+  Zamówienie 2: Media Expert. Tryb: Multirabaty: piąty produkt za 1 zł, 2 szt. w programie
+    pralka       Bosch       PRALKA-B         z kodem     3 000 | bez kodu     3 300 -> płacisz     3 300  [multirabaty]
+    plyta        Electrolux  PLYTA-A          z kodem     1 850 | bez kodu     2 100 -> płacisz     1 470  [multirabaty]
+  Cashbacki: Bosch „Zyskaj do 3 000 zł” (gotowanie) 600 zł, Bosch suszarki i pralko-suszarki „do 1 000 zł” 600 zł
+
+=== #3  KOSZT KOŃCOWY 16 672 zł  (na paragonach 19 470 zł, zwrot rat 1 298 zł, cashbacki 1 500 zł) ===
+  Zamówienie 1: RTV Euro AGD. Tryb: Piąty produkt za 1 zł (kod WIEL), 3 szt. w programie + raty gratis: zwrot ok. 886 zł (kredyt 13 290 zł)
+    lodowka      Haier       LODOWKA-A        z kodem     4 300 | bez kodu     4 500 -> płacisz     4 500  [wiel,30za300]
+    pralka       Bosch       PRALKA-A         z kodem     3 800 | bez kodu     4 200 -> płacisz     1 890  [wiel]
+    piekarnik_mw Bosch       PIEKARNIK-A      z kodem     4 800 | bez kodu     5 000 -> płacisz     5 000  [wiel]
+    plyta        Electrolux  PLYTA-A          z kodem     1 900 | bez kodu     2 000 -> płacisz     1 900  [30za300]
+  Zamówienie 2: RTV Euro AGD. Tryb: Piąty produkt za 1 zł (kod WIEL), 2 szt. w programie + raty gratis: zwrot ok. 412 zł (kredyt 6 180 zł)
+    suszarka     Bosch       SUSZARKA-B       z kodem     3 500 | bez kodu     3 800 -> płacisz     3 800  [wiel]
+    zmywarka     Siemens     ZMYWARKA-A       z kodem     2 800 | bez kodu     3 400 -> płacisz     2 380  [wiel,30za300]
+  Cashbacki: Siemens „Zyskaj do 6 500 zł” 300 zł, Bosch „Zyskaj do 3 000 zł” (gotowanie) 600 zł, Bosch suszarki i pralko-suszarki „do 1 000 zł” 600 zł
+
+--- najlepszy koszt końcowy z danym modelem: pralka
+    PRALKA-A                          16 600,67 zł
+    PRALKA-B                             16 618 zł
+--- najlepszy koszt końcowy z danym modelem: suszarka
+    SUSZARKA-B                        16 600,67 zł
+    SUSZARKA-A                        16 690,66 zł
+--- najlepszy koszt końcowy z danym modelem: plyta
+    PLYTA-B                           16 600,67 zł
+    PLYTA-A                              16 618 zł
